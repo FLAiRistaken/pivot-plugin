@@ -1,3 +1,5 @@
+> Archived 2026-11-28, superseded by AGENTS.md
+
 # Plugin Context - Pivot Analytics Minecraft Plugin
 
 **Version:** 0.2.0  
