@@ -1,3 +1,5 @@
+> Archived 2026-11-28, superseded by AGENTS.md
+
 - [PivotAnalytics Plugin Overview](README.md) — Minecraft server analytics: player events, TPS, profiling
 - [CLAUDE.md](CLAUDE.md) — Privacy/security invariants, build commands, API auth details
 
